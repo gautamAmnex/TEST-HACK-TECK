@@ -1,0 +1,13 @@
+stages: [test, build, scan, report]
+
+# AUDITOR_PROJECT is the GitLab path of the auditor repository, for example my-group/auditor.
+include:
+  - project: $AUDITOR_PROJECT
+    ref: main
+    file: /ci/security-scans.yml
+
+tests:
+  stage: test
+  image: maven:3.9-eclipse-temurin-17
+  script:
+    - mvn -B verify

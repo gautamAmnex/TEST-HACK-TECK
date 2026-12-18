@@ -1,0 +1,4 @@
+database:
+  url: "jdbc:h2:mem:bookstore"
+  user: "store"
+  password: "Vq7mT2xLp9Rk4sWz"
